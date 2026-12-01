@@ -7,8 +7,7 @@ using System.Windows.Forms;
 
 namespace RogueSquadronDirectLauncher
 {
-    // Small click-through HUD for the mission clock and dump status.
-    // No collision or moving-object detection is performed in this launcher.
+    // Small click-through overlay for IGT and memory-dump status.
     internal sealed class GameHudOverlay : Form
     {
         private readonly System.Windows.Forms.Timer timer = new System.Windows.Forms.Timer();
